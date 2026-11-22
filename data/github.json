@@ -156,19 +156,6 @@
     "total_12mo": 4646,
     "weeks": [
       {
-        "start": "2025-11-23",
-        "count": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
         "start": "2025-11-30",
         "count": 0,
         "days": [
@@ -830,6 +817,13 @@
           14,
           56
         ]
+      },
+      {
+        "start": "2026-11-22",
+        "count": 0,
+        "days": [
+          0
+        ]
       }
     ]
   },
@@ -844,5 +838,5 @@
       "stars_earned": "public: REST stargazers_count, summed over eligible public repos"
     }
   },
-  "last_changed": "2026-11-21"
+  "last_changed": "2026-11-22"
 }
