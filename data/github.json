@@ -153,7 +153,7 @@
   ],
   "repos_with_language_bytes": 7,
   "contributions": {
-    "total_12mo": 4753,
+    "total_12mo": 4817,
     "weeks": [
       {
         "start": "2025-11-30",
@@ -820,18 +820,19 @@
       },
       {
         "start": "2026-11-22",
-        "count": 102,
+        "count": 166,
         "days": [
           0,
           12,
-          90
+          112,
+          42
         ]
       }
     ]
   },
   "signal": {
     "mode": "public",
-    "contributions_12mo": 4753,
+    "contributions_12mo": 4817,
     "repos_contributed_12mo": 9,
     "sources": {
       "contributions_12mo": "public: GraphQL contributionCalendar",
@@ -840,5 +841,5 @@
       "stars_earned": "public: REST stargazers_count, summed over eligible public repos"
     }
   },
-  "last_changed": "2026-11-24"
+  "last_changed": "2026-11-25"
 }
