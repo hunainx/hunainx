@@ -35,7 +35,7 @@
       "language": "TypeScript",
       "stars": 0,
       "topics": [],
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-30",
       "has_language_bytes": true
     },
     {
@@ -153,7 +153,7 @@
   ],
   "repos_with_language_bytes": 7,
   "contributions": {
-    "total_12mo": 4913,
+    "total_12mo": 4949,
     "weeks": [
       {
         "start": "2025-12-07",
@@ -807,30 +807,31 @@
       },
       {
         "start": "2026-11-22",
-        "count": 260,
+        "count": 244,
         "days": [
           0,
           12,
-          112,
-          53,
-          72,
+          111,
+          43,
+          67,
           8,
           3
         ]
       },
       {
         "start": "2026-11-29",
-        "count": 2,
+        "count": 54,
         "days": [
           0,
-          2
+          26,
+          28
         ]
       }
     ]
   },
   "signal": {
     "mode": "public",
-    "contributions_12mo": 4913,
+    "contributions_12mo": 4949,
     "repos_contributed_12mo": 9,
     "sources": {
       "contributions_12mo": "public: GraphQL contributionCalendar",
@@ -839,5 +840,5 @@
       "stars_earned": "public: REST stargazers_count, summed over eligible public repos"
     }
   },
-  "last_changed": "2026-11-30"
+  "last_changed": "2026-12-01"
 }
