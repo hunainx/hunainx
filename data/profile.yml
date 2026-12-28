@@ -1,33 +1,44 @@
 # Everything the profile says. Edit, push to main, and the workflow rebuilds the page.
-# Rule: only claims a visitor can check, or that are marked as confidential.
+# Rule: speak with confidence, but only make claims a visitor can check, or mark them as confidential.
 
 name: "Hunain Ahmed"
 
-# Large line under the name in the banner.
-statement: "I design and ship AI tools, products and websites."
+# Large line under the name in the banner, and the quieter line below it.
+statement: "I turn ambitious ideas into working products."
+range: "AI systems, developer tools and websites people remember."
 
 # Markdown paragraphs under the banner.
 about:
   - >-
-    I'm an AI specialist and product builder in Mysuru, India. I write the spec and the
-    architecture, direct AI coding agents through the build, then audit the result against
-    the spec before it ships.
+    I'm an AI specialist and product builder from Mysuru, India. I take an idea from a blank page
+    to something live: the research, the spec, the architecture, the design direction and the launch.
+  - >-
+    I came to software from US healthcare revenue operations, work where one wrong detail can sink a
+    claim. I bring that care to everything I build. AI agents give me the pace of a team;
+    the judgement, the taste and the final check are mine.
 
 links:
-  - { label: "Email", url: "mailto:hunainahmedx@gmail.com" }
-  - { label: "Frictionborn", url: "https://frictionborn.com" }
+  - { label: "Email me", url: "mailto:hunainahmedx@gmail.com" }
+  - { label: "Visit Frictionborn", url: "https://frictionborn.com" }
+
+# "What I bring". Keep each one provable.
+strengths:
+  - "**Range.** A legal evidence archive, a React motion library, a hand-tracking Chrome extension and live business sites, all led by me as product lead, architect and reviewer."
+  - "**Rigour.** Traceward has 246 automated tests and rejects any AI finding whose evidence isn't really there."
+  - "**Honesty.** When Traceward missed one of its own targets, I published the failed result in the README instead of hiding it."
+  - "**Pace.** More than 5,000 GitHub contributions in 2026."
 
 # Open-source cards, in order. `repo` must be a public repo of this account.
 # art: evidence | citation | dust | registry (scripts/components/cards.py)
 work:
   - repo: traceward
     title: "Traceward"
-    text: "Audits AI-written code against its spec. Evidence is verified before a finding is reported."
+    text: "Catches AI when it makes things up about code. No finding is reported until its evidence is verified."
     licence: "Apache 2.0"
     art: evidence
   - repo: casefile
     title: "Casefile"
-    text: "Turns a case's documents into an archive Claude can search and cite, down to the page."
+    text: "Lets Claude search a legal case file and trace each answer to its document and page."
     licence: "AGPL 3.0"
     art: citation
   - repo: snap-vanish
@@ -37,24 +48,29 @@ work:
     art: dust
   - repo: startup-naming
     title: "Startup Naming"
-    text: "A Claude skill that only suggests a name once its exact .com is confirmed free."
+    text: "Finds your startup a name, and only shows it once the exact .com is confirmed free."
     licence: "MIT"
     art: registry
 
-# "Live and in use" table. Leave url empty when there is nothing public to open.
+# Live sites. Their cards are images in media/: after changing one, run scripts/live_cards.py.
 live:
-  - name: "Frictionborn"
+  - id: frictionborn
+    name: "Frictionborn"
     url: "https://frictionborn.com"
-    text: "Product studio site and an open-source motion library for React. 25 components; the npm release is pending."
-  - name: "Airo Rentals"
+    text: "A product studio and its React motion library, built so AI coding agents can use it correctly."
+    wide: true
+  - id: airo-rentals
+    name: "Airo Rentals"
     url: "https://airorentals.com"
-    text: "Self-drive rental site in English, Kannada and Hindi, with date-based booking requests and upfront pricing."
-  - name: "Rumer Groups"
+    text: "Self-drive car rental for Mysuru in three languages, with upfront pricing."
+  - id: rumer-groups
+    name: "Rumer Groups"
     url: "https://rumergroups.com"
-    text: "Corporate site for the holding company behind Airo Rentals."
-  - name: "Evidence\u00a0platform"
-    url: ""
-    text: "OCR, transcription and vector search over legal document archives, served to Claude through MCP. Confidential, and separate from Casefile."
+    text: "The corporate home of the holding company behind Airo."
+
+confidential: >-
+  **Also in use:** an evidence platform for legal investigations, with OCR, transcription and vector
+  search served to Claude through MCP. It is confidential, and separate from Casefile.
 
 method:
   - "**Frame** the real problem, and ask whether the product should exist at all."
@@ -66,6 +82,8 @@ tools:
   - { group: "AI", items: "Claude Code, MCP, Google Antigravity, Gemini" }
   - { group: "Code", items: "TypeScript, Python, React, GSAP, WebGL" }
   - { group: "Data and cloud", items: "PostgreSQL, pgvector, Supabase, Google Cloud Run, Netlify" }
+
+closing: "Have a product, a site or an AI system in mind? [Tell me about it](mailto:hunainahmedx@gmail.com)."
 
 # Include private contributions in the count when a PROFILE_READ_TOKEN secret exists (counts only).
 show_private_contribution_count: true

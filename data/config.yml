@@ -15,4 +15,7 @@ tokens:
   dark:  { bg: "#0D1117", surface: "#151B23", line: "#3D444D", text: "#F0F6FC", muted: "#9198A1", quiet: "#3D444D", accent: "#F0883E" }
   light: { bg: "#FFFFFF", surface: "#F6F8FA", line: "#D1D9E0", text: "#1F2328", muted: "#59636E", quiet: "#C5CDD6", accent: "#BC4C00" }
 
+# Fire and ash: the banner and the card drawings are the same charcoal in both themes.
+ember: { bg: "#12100E", bg2: "#1D1916", line: "#3A3029", quiet: "#4B4038", muted: "#A79C92", text: "#F6F0E8", accent: "#FF8A3D", hot: "#FFC48A", deep: "#C2410C" }
+
 budgets: { svg_max: 61440, assets_total_max: 716800 }

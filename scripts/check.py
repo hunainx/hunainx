@@ -63,6 +63,10 @@ def main() -> None:
         for key in ("text", "muted", "accent"):
             ok(contrast(t[key], t["bg"]) >= 4.5, f"{mode} {key} on bg is below 4.5:1")
 
+    e = cfg["ember"]
+    for key in ("text", "muted", "accent", "hot"):
+        ok(contrast(e[key], e["bg2"]) >= 4.5, f"ember {key} is below 4.5:1")
+
     svgs = sorted((ROOT / "assets").rglob("*.svg"))
     desc = {f.stem: check_svg(f, cfg["budgets"]["svg_max"]) for f in svgs}
     ok(bool(svgs), "no SVGs were built")
@@ -78,7 +82,7 @@ def main() -> None:
     for a in re.findall(r"<img\b[^>]*>", md):
         ok(bool(re.search(r'alt="[^"]{10,}"', a)), "README image without alt text")
     plain = html.unescape(md)
-    for words in [p["statement"], *(w["text"] for w in p["live"]), *p["method"]]:
+    for words in [p["statement"], *(w["text"] for w in p["live"]), *p["method"], *p["strengths"]]:
         ok(words in plain, f"README is missing: {words[:50]!r}")
     for r in p["live"]:
         ok(not r["url"] or r["url"].startswith("https://"), f"{r['name']}: link is not https")

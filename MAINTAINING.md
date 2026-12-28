@@ -14,7 +14,7 @@ The `refresh` workflow rebuilds the page, usually within a minute. Don't edit `R
 ## Common changes
 
 - **Feature another repo:** add a block under `work` with one of the drawings in `ART` (`cards.py`), or add a new drawing there. The repo must be public. Keep an even number so the two columns stay full.
-- **Add a live project:** add a block under `live`. Leave `url` empty if there is nothing public to open.
+- **Change a live project:** edit its block under `live`, put a screenshot in `media/src/<id>.webp`, then run `python scripts/live_cards.py` (needs Chrome, `playwright` and `pillow`) and commit `media/`. The daily workflow does not redraw these.
 - **Refresh the numbers now:** Actions → refresh → Run workflow. It also runs every day.
 
 Only write claims a visitor can check, or mark them as confidential.

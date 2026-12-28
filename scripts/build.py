@@ -41,7 +41,7 @@ def main() -> None:
 
     for tier in tiers:
         for m in modes:
-            write(f"assets/hero-{tier}-{m}.svg", hero.render(cfg["tokens"][m], p, gh, cfg, tier))
+            write(f"assets/hero-{tier}-{m}.svg", hero.render({**cfg["ember"], "edge": cfg["tokens"][m]["bg"]}, p, gh, cfg, tier))
 
     work = [w for w in p["work"] if w["repo"] in repos]  # a repo that is no longer public drops out
     links = []
@@ -52,19 +52,27 @@ def main() -> None:
             probe = cards.Doc(10, cfg["tokens"]["dark"])
             h = max(cards.size(probe, c, cfg, tier)[1] for c in (row if tier != "mobile" else [item]))
             for m in modes:
-                write(f"assets/work/{item['repo']}-{tier}-{m}.svg", cards.render(cfg["tokens"][m], repo, item, cfg, tier, i % 2, h))
+                write(f"assets/work/{item['repo']}-{tier}-{m}.svg", cards.render({**cfg["tokens"][m], "e": cfg["ember"]}, repo, item, cfg, tier, i % 2, h))
         links.append(f'<a href="{esc(repo["url"])}">{picture("assets/work/" + item["repo"], cards.alt(repo, item, cfg), cfg["breakpoints"])}</a>')
 
-    rows = ["| Project | What it is |", "| :-- | :-- |"]
-    rows += [f"| {'[**' + r['name'] + '**](' + r['url'] + ')' if r['url'] else '**' + r['name'] + '**'} | {r['text']} |" for r in p["live"]]
+    live = []
+    for r in p["live"]:
+        src = "".join(f'<source media="(prefers-color-scheme: {m}){c}" srcset="media/{r["id"]}-{t}-{m}.webp">'
+                      for t, c in (("desktop", f" and (min-width: {cfg['breakpoints']['desktop']}px)"), ("mobile", "")) for m in modes)
+        w = cfg["hero_width"]["desktop"] if r.get("wide") else cfg["card_width"]["desktop"]
+        live.append(f'<a href="{esc(r["url"])}"><picture>{src}<img src="media/{r["id"]}-desktop-light.webp" width="{w}" alt="{esc(r["name"] + ": " + r["text"])}"></picture></a>')
+    flat = lambda x: " ".join(x.split())  # noqa: E731
     md = (ROOT / "templates" / "README.md.tpl").read_text(encoding="utf-8").format(
         hero=f"<p>{picture('assets/hero', hero.alt(p, gh, cfg), cfg['breakpoints'])}</p>",
-        about="\n\n".join(" ".join(a.split()) for a in p["about"]),
-        links=" · ".join(f"[{x['label']}]({x['url']})" for x in p["links"]),
+        about="\n\n".join(flat(a) for a in p["about"]),
+        links=" · ".join(f"[**{x['label']}**]({x['url']})" for x in p["links"]),
+        strengths="\n".join(f"- {s}" for s in p["strengths"]),
         work="<p>" + "".join(links) + "</p>",   # no whitespace: the two columns must share a line
-        live="\n".join(rows),
+        live="<p>" + "".join(live) + "</p>",
+        confidential=flat(p["confidential"]),
         method="\n".join(f"{i}. {s}" for i, s in enumerate(p["method"], 1)),
         tools="\n".join(f"- **{x['group']}:** {x['items']}" for x in p["tools"]),
+        closing=p["closing"],
     )
     (ROOT / "README.md").write_text(md, encoding="utf-8", newline="\n")
     print(f"build: {len(list((ROOT / 'assets').rglob('*.svg')))} SVGs, {len(work)} cards")

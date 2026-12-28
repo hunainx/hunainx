@@ -6,13 +6,19 @@
 
 {links}
 
+## What I bring
+
+{strengths}
+
+## Live
+
+{live}
+
+{confidential}
+
 ## Open source
 
 {work}
-
-## Live and in use
-
-{live}
 
 ## How I work
 
@@ -22,4 +28,8 @@
 
 {tools}
 
-<sub>The banner chart and repository details refresh daily from public GitHub data.</sub>
+## Let's build something
+
+{closing}
+
+<sub>The banner chart refreshes daily from public GitHub data.</sub>
