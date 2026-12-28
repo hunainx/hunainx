@@ -9,6 +9,7 @@ The `refresh` workflow rebuilds the page, usually within a minute. Don't edit `R
 | `data/config.yml` | Colours, sizes, length of the contribution scale |
 | `templates/README.md.tpl` | Order of the sections and their headings |
 | `scripts/components/hero.py` | The banner |
+| `scripts/components/panels.py` | The "What I build" and "From idea to live" panels |
 | `scripts/components/cards.py` | The open-source cards and their drawings |
 
 ## Common changes

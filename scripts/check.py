@@ -44,7 +44,7 @@ def check_svg(path, budget: int) -> str:
         if tag == "text":  # measured with the committed fonts, which are at least as wide as the system ones
             run, fs, x = "".join(el.itertext()), float(el.get("font-size")), float(el.get("x"))
             w = _measure.width("mono" if "mo" in (el.get("class") or "").split() else "sans", fs, run)
-            left = x - w if el.get("text-anchor") == "end" else x
+            left = {"end": x - w, "middle": x - w / 2}.get(el.get("text-anchor"), x)
             ok(left >= -.5 and left + w <= vw + .5 and float(el.get("y")) <= vh, f"{rel}: text {run[:30]!r} leaves the image")
     ok(not re.search(r"url\(\s*['\"]?(https?:|//)|@import", raw), f"{rel}: external url")
     ok("animation:" not in raw or "prefers-reduced-motion" in raw, f"{rel}: no reduced-motion rule")
@@ -82,7 +82,7 @@ def main() -> None:
     for a in re.findall(r"<img\b[^>]*>", md):
         ok(bool(re.search(r'alt="[^"]{10,}"', a)), "README image without alt text")
     plain = html.unescape(md)
-    for words in [p["statement"], *(w["text"] for w in p["live"]), p["closing"]]:
+    for words in [p["statement"], *(w["text"] for w in p["live"] + p["craft"] + p["workflow"]), p["closing"]]:
         ok(words in plain, f"README is missing: {words[:50]!r}")
     for r in p["live"]:
         ok(not r["url"] or r["url"].startswith("https://"), f"{r['name']}: link is not https")

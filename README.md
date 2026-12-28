@@ -6,11 +6,19 @@ Co-founder of [**Frictionborn**](https://frictionborn.com), a venture house and 
 
 What you see here is the public part.
 
+## What I build
+
+<p><picture><source media="(prefers-color-scheme: dark) and (min-width: 1260px)" srcset="assets/craft-desktop-dark.svg"><source media="(prefers-color-scheme: light) and (min-width: 1260px)" srcset="assets/craft-desktop-light.svg"><source media="(prefers-color-scheme: dark) and (min-width: 1012px)" srcset="assets/craft-mid-dark.svg"><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="assets/craft-mid-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/craft-mobile-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/craft-mobile-light.svg"><img src="assets/craft-desktop-light.svg" alt="Intelligence: AI that reasons over real evidence and shows its sources. Experience: Interfaces with weight, light and motion. Foundations: Data, cloud and access, engineered to hold. Ventures: From the first sketch to launch day."></picture></p>
+
 ## Company
 
 <p><a href="https://frictionborn.com"><picture><source media="(prefers-color-scheme: dark) and (min-width: 1260px)" srcset="media/frictionborn-desktop-dark.webp"><source media="(prefers-color-scheme: light) and (min-width: 1260px)" srcset="media/frictionborn-desktop-light.webp"><source media="(prefers-color-scheme: dark)" srcset="media/frictionborn-mobile-dark.webp"><source media="(prefers-color-scheme: light)" srcset="media/frictionborn-mobile-light.webp"><img src="media/frictionborn-desktop-light.webp" width="840" alt="Frictionborn: Venture house, product studio, and motion for React forged for AI agents."></picture></a></p>
 
 **Not pictured:** the evidence platform I built for live legal investigations. Confidential.
+
+## From idea to live
+
+<p><picture><source media="(prefers-color-scheme: dark) and (min-width: 1260px)" srcset="assets/workflow-desktop-dark.svg"><source media="(prefers-color-scheme: light) and (min-width: 1260px)" srcset="assets/workflow-desktop-light.svg"><source media="(prefers-color-scheme: dark) and (min-width: 1012px)" srcset="assets/workflow-mid-dark.svg"><source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="assets/workflow-mid-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/workflow-mobile-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/workflow-mobile-light.svg"><img src="assets/workflow-desktop-light.svg" alt="Spark: An idea worth the fight. Most don&#x27;t make it past here. Blueprint: Every hard decision, made before the first line of code. Swarm: AI agents building in parallel, under one vision. Trial by fire: Everything gets attacked. What breaks goes back. Live: Out in the world, and getting sharper."></picture></p>
 
 ## Open source
 
@@ -18,4 +26,4 @@ What you see here is the public part.
 
 ## Contact
 
-Building something ambitious? **[hello@frictionborn.com](mailto:hello@frictionborn.com)**
+Building something ambitious? **[hunainahmedx@gmail.com](mailto:hunainahmedx@gmail.com)**

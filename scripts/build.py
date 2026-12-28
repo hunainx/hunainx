@@ -9,7 +9,7 @@ import shutil
 
 import yaml
 
-from components import cards, hero
+from components import cards, hero, panels
 from svgkit import ROOT, esc
 
 
@@ -43,6 +43,9 @@ def main() -> None:
         for m in modes:
             write(f"assets/hero-{tier}-{m}.svg", hero.render({**cfg["ember"], "edge": cfg["tokens"][m]["bg"]}, p, gh, cfg, tier))
 
+            for name, fn in (("craft", panels.craft), ("workflow", panels.workflow)):
+                write(f"assets/{name}-{tier}-{m}.svg", fn(cfg["ember"], p[name], cfg["hero_width"][tier], tier))
+
     work = [w for w in p["work"] if w["repo"] in repos]  # a repo that is no longer public drops out
     links = []
     for i, item in enumerate(work):
@@ -67,6 +70,8 @@ def main() -> None:
         about="\n\n".join(flat(a) for a in p["about"]),
         work="<p>" + "".join(links) + "</p>",   # no whitespace: the two columns must share a line
         live="<p>" + "".join(live) + "</p>",
+        craft=f"<p>{picture('assets/craft', panels.alt(p['craft']), cfg['breakpoints'])}</p>",
+        workflow=f"<p>{picture('assets/workflow', panels.alt(p['workflow']), cfg['breakpoints'])}</p>",
         confidential=flat(p["confidential"]),
         closing=p["closing"],
     )

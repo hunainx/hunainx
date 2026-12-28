@@ -4,11 +4,19 @@
 
 {about}
 
+## What I build
+
+{craft}
+
 ## Company
 
 {live}
 
 {confidential}
+
+## From idea to live
+
+{workflow}
 
 ## Open source
 

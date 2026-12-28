@@ -51,7 +51,22 @@ live:
 confidential: >-
   **Not pictured:** the evidence platform I built for live legal investigations. Confidential.
 
-closing: "Building something ambitious? **[hello@frictionborn.com](mailto:hello@frictionborn.com)**"
+# "What I build" panel: four columns. art: minds | motion | bedrock | launch (scripts/components/panels.py)
+craft:
+  - { title: "Intelligence", text: "AI that reasons over real evidence and shows its sources.", art: minds }
+  - { title: "Experience", text: "Interfaces with weight, light and motion.", art: motion }
+  - { title: "Foundations", text: "Data, cloud and access, engineered to hold.", art: bedrock }
+  - { title: "Ventures", text: "From the first sketch to launch day.", art: launch }
+
+# "From idea to live" panel: exactly five stages, left to right.
+workflow:
+  - { title: "Spark", text: "An idea worth the fight. Most don't make it past here." }
+  - { title: "Blueprint", text: "Every hard decision, made before the first line of code." }
+  - { title: "Swarm", text: "AI agents building in parallel, under one vision." }
+  - { title: "Trial by fire", text: "Everything gets attacked. What breaks goes back." }
+  - { title: "Live", text: "Out in the world, and getting sharper." }
+
+closing: "Building something ambitious? **[hunainahmedx@gmail.com](mailto:hunainahmedx@gmail.com)**"
 
 # Include private contributions in the count when a PROFILE_READ_TOKEN secret exists (counts only).
 show_private_contribution_count: true
