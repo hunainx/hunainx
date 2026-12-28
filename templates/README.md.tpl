@@ -4,7 +4,7 @@
 
 {about}
 
-## Companies and products
+## Company
 
 {live}
 

@@ -47,14 +47,6 @@ live:
     url: "https://frictionborn.com"
     text: "Venture house, product studio, and motion for React forged for AI agents."
     wide: true
-  - id: airo-rentals
-    name: "Airo Rentals"
-    url: "https://airorentals.com"
-    text: "Mysuru's self-drive rental, rebuilt."
-  - id: rumer-groups
-    name: "Rumer Groups"
-    url: "https://rumergroups.com"
-    text: "A holding company that looks like one."
 
 confidential: >-
   **Not pictured:** the evidence platform I built for live legal investigations. Confidential.
