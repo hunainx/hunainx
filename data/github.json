@@ -153,7 +153,7 @@
   ],
   "repos_with_language_bytes": 7,
   "contributions": {
-    "total_12mo": 5280,
+    "total_12mo": 5281,
     "weeks": [
       {
         "start": "2026-01-04",
@@ -820,17 +820,17 @@
       },
       {
         "start": "2026-12-27",
-        "count": 4,
+        "count": 5,
         "days": [
           0,
-          4
+          5
         ]
       }
     ]
   },
   "signal": {
     "mode": "public",
-    "contributions_12mo": 5280,
+    "contributions_12mo": 5281,
     "repos_contributed_12mo": 9,
     "sources": {
       "contributions_12mo": "public: GraphQL contributionCalendar",
