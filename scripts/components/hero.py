@@ -22,7 +22,7 @@ def days(gh: dict, weeks: int) -> list[tuple[dt.date, int]]:
 
 def caption(gh: dict, weeks: int) -> tuple[str, str]:
     total = (gh.get("signal") or {}).get("contributions_12mo")
-    return f"Every day I built, last {weeks} weeks", f"{total:,} in the last year" if total else ""
+    return f"{weeks} weeks of shipping", f"{total:,} contributions in the last year" if total else ""
 
 
 def alt(p: dict, gh: dict, cfg: dict) -> str:

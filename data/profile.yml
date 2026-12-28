@@ -1,54 +1,42 @@
 # Everything the profile says. Edit, push to main, and the workflow rebuilds the page.
-# Rule: speak with confidence, but only make claims a visitor can check, or mark them as confidential.
+# Voice: state it, don't explain it. Short lines. Every claim must still be true.
 
 name: "Hunain Ahmed"
 
 # Large line under the name in the banner, and the quieter line below it.
-statement: "I turn ambitious ideas into working products."
-range: "AI systems, developer tools and websites people remember."
+statement: "I build companies, products and the AI behind them."
+range: "Mysuru, India. Building for the world."
 
-# Markdown paragraphs under the banner.
+# Lines under the banner. Titles first, no explaining.
 about:
   - >-
-    I'm an AI specialist and product builder from Mysuru, India. I take an idea from a blank page
-    to something live: the research, the spec, the architecture, the design direction and the launch.
-  - >-
-    I came to software from US healthcare revenue operations, work where one wrong detail can sink a
-    claim. I bring that care to everything I build. AI agents give me the pace of a team;
-    the judgement, the taste and the final check are mine.
-
-links:
-  - { label: "Email me", url: "mailto:hunainahmedx@gmail.com" }
-  - { label: "Visit Frictionborn", url: "https://frictionborn.com" }
-
-# "What I bring". Keep each one provable.
-strengths:
-  - "**Range.** A legal evidence archive, a React motion library, a hand-tracking Chrome extension and live business sites, all led by me as product lead, architect and reviewer."
-  - "**Rigour.** Traceward has 246 automated tests and rejects any AI finding whose evidence isn't really there."
-  - "**Honesty.** When Traceward missed one of its own targets, I published the failed result in the README instead of hiding it."
-  - "**Pace.** More than 5,000 GitHub contributions in 2026."
+    Co-founder of [**Frictionborn**](https://frictionborn.com), a venture house and product studio.
+    Creator of [**Traceward**](https://github.com/hunainx/traceward),
+    [**Casefile**](https://github.com/hunainx/casefile) and
+    [**Snap Vanish**](https://github.com/hunainx/snap-vanish).
+  - "What you see here is the public part."
 
 # Open-source cards, in order. `repo` must be a public repo of this account.
 # art: evidence | citation | dust | registry (scripts/components/cards.py)
 work:
   - repo: traceward
     title: "Traceward"
-    text: "Catches AI when it makes things up about code. No finding is reported until its evidence is verified."
+    text: "The lie detector for AI-built code."
     licence: "Apache 2.0"
     art: evidence
   - repo: casefile
     title: "Casefile"
-    text: "Lets Claude search a legal case file and trace each answer to its document and page."
+    text: "Question an entire case. Get the exact page."
     licence: "AGPL 3.0"
     art: citation
   - repo: snap-vanish
     title: "Snap Vanish"
-    text: "Snap your fingers on a video call and turn to dust. The room stays, your mic mutes."
+    text: "Snap your fingers. Vanish from the call."
     licence: "MIT"
     art: dust
   - repo: startup-naming
     title: "Startup Naming"
-    text: "Finds your startup a name, and only shows it once the exact .com is confirmed free."
+    text: "Names worth owning, with the .com still free."
     licence: "MIT"
     art: registry
 
@@ -57,33 +45,21 @@ live:
   - id: frictionborn
     name: "Frictionborn"
     url: "https://frictionborn.com"
-    text: "A product studio and its React motion library, built so AI coding agents can use it correctly."
+    text: "Venture house, product studio, and motion for React forged for AI agents."
     wide: true
   - id: airo-rentals
     name: "Airo Rentals"
     url: "https://airorentals.com"
-    text: "Self-drive car rental for Mysuru in three languages, with upfront pricing."
+    text: "Mysuru's self-drive rental, rebuilt."
   - id: rumer-groups
     name: "Rumer Groups"
     url: "https://rumergroups.com"
-    text: "The corporate home of the holding company behind Airo."
+    text: "A holding company that looks like one."
 
 confidential: >-
-  **Also in use:** an evidence platform for legal investigations, with OCR, transcription and vector
-  search served to Claude through MCP. It is confidential, and separate from Casefile.
+  **Not pictured:** the evidence platform I built for live legal investigations. Confidential.
 
-method:
-  - "**Frame** the real problem, and ask whether the product should exist at all."
-  - "**Specify** it precisely: data, boundaries and behaviour are decided before code."
-  - "**Build** with AI agents in small, scoped pieces, and review every one."
-  - "**Audit** the result against the spec, fix what fails, then ship."
-
-tools:
-  - { group: "AI", items: "Claude Code, MCP, Google Antigravity, Gemini" }
-  - { group: "Code", items: "TypeScript, Python, React, GSAP, WebGL" }
-  - { group: "Data and cloud", items: "PostgreSQL, pgvector, Supabase, Google Cloud Run, Netlify" }
-
-closing: "Have a product, a site or an AI system in mind? [Tell me about it](mailto:hunainahmedx@gmail.com)."
+closing: "Building something ambitious? **[hello@frictionborn.com](mailto:hello@frictionborn.com)**"
 
 # Include private contributions in the count when a PROFILE_READ_TOKEN secret exists (counts only).
 show_private_contribution_count: true

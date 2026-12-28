@@ -4,13 +4,7 @@
 
 {about}
 
-{links}
-
-## What I bring
-
-{strengths}
-
-## Live
+## Companies and products
 
 {live}
 
@@ -20,16 +14,6 @@
 
 {work}
 
-## How I work
-
-{method}
-
-## Tools
-
-{tools}
-
-## Let's build something
+## Contact
 
 {closing}
-
-<sub>The banner chart refreshes daily from public GitHub data.</sub>

@@ -5,7 +5,7 @@ The `refresh` workflow rebuilds the page, usually within a minute. Don't edit `R
 
 | File | Holds |
 | :-- | :-- |
-| `data/profile.yml` | Every word on the page: statement, about, links, open-source cards, live projects, method, tools |
+| `data/profile.yml` | Every word on the page: statement, titles, live projects, open-source cards, contact |
 | `data/config.yml` | Colours, sizes, length of the contribution scale |
 | `templates/README.md.tpl` | Order of the sections and their headings |
 | `scripts/components/hero.py` | The banner |
@@ -17,7 +17,7 @@ The `refresh` workflow rebuilds the page, usually within a minute. Don't edit `R
 - **Change a live project:** edit its block under `live`, put a screenshot in `media/src/<id>.webp`, then run `python scripts/live_cards.py` (needs Chrome, `playwright` and `pillow`) and commit `media/`. The daily workflow does not redraw these.
 - **Refresh the numbers now:** Actions → refresh → Run workflow. It also runs every day.
 
-Only write claims a visitor can check, or mark them as confidential.
+State it, don't explain it. Keep lines short, and keep every claim true.
 
 ## Run it locally
 

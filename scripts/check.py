@@ -75,14 +75,14 @@ def main() -> None:
     # the banner's numbers are GitHub's numbers
     total = gh.get("signal", {}).get("contributions_12mo")
     if total:
-        ok(f"{total:,} in the last year" in desc.get("hero-desktop-dark", ""), "banner total does not match github.json")
+        ok(f"{total:,} contributions in the last year" in desc.get("hero-desktop-dark", ""), "banner total does not match github.json")
 
     for ref in re.findall(r'(?:src|srcset)="([^"]+)"', md):
         ok((ROOT / ref).exists(), f"README points at a missing file: {ref}")
     for a in re.findall(r"<img\b[^>]*>", md):
         ok(bool(re.search(r'alt="[^"]{10,}"', a)), "README image without alt text")
     plain = html.unescape(md)
-    for words in [p["statement"], *(w["text"] for w in p["live"]), *p["method"], *p["strengths"]]:
+    for words in [p["statement"], *(w["text"] for w in p["live"]), p["closing"]]:
         ok(words in plain, f"README is missing: {words[:50]!r}")
     for r in p["live"]:
         ok(not r["url"] or r["url"].startswith("https://"), f"{r['name']}: link is not https")

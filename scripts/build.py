@@ -65,13 +65,9 @@ def main() -> None:
     md = (ROOT / "templates" / "README.md.tpl").read_text(encoding="utf-8").format(
         hero=f"<p>{picture('assets/hero', hero.alt(p, gh, cfg), cfg['breakpoints'])}</p>",
         about="\n\n".join(flat(a) for a in p["about"]),
-        links=" · ".join(f"[**{x['label']}**]({x['url']})" for x in p["links"]),
-        strengths="\n".join(f"- {s}" for s in p["strengths"]),
         work="<p>" + "".join(links) + "</p>",   # no whitespace: the two columns must share a line
         live="<p>" + "".join(live) + "</p>",
         confidential=flat(p["confidential"]),
-        method="\n".join(f"{i}. {s}" for i, s in enumerate(p["method"], 1)),
-        tools="\n".join(f"- **{x['group']}:** {x['items']}" for x in p["tools"]),
         closing=p["closing"],
     )
     (ROOT / "README.md").write_text(md, encoding="utf-8", newline="\n")
