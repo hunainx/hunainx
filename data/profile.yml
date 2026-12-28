@@ -1,93 +1,71 @@
-# Profile content. Edit and push; the workflow rebuilds the README.
-# Empty fields are omitted from the profile.
-# Positioning rule: broad at the top (range), technical depth underneath (evidence).
+# Everything the profile says. Edit, push to main, and the workflow rebuilds the page.
+# Rule: only claims a visitor can check, or that are marked as confidential.
 
 name: "Hunain Ahmed"
 
-# Hero subtitle (rendered uppercase). The broad positioning.
-role: "AI · Software · Products"
+# Large line under the name in the banner.
+statement: "I design and ship AI tools, products and websites."
 
-# Hero tagline.
-tagline: "Turning ambiguous problems into products, intelligent systems and working software."
-
-# Hero depth line: small mono line under the tagline. The technical proof beneath the range.
-depth: ["MCP", "Cloud Run", "PostgreSQL + pgvector", "Supabase", "Retrieval", "Interactive web", "Automation"]
-
-positioning: "I turn ambiguous problems into products, intelligent systems and working software."
-
-about: >-
-  I take ambiguous problems and turn them into structured ideas, products and
-  working systems.
-
-  I think before I build. I research the domain, challenge the original idea,
-  and define what the product should actually be. Then I design the
-  architecture, specify it precisely, and lead the implementation. AI agents
-  accelerate the build. I set the direction, review everything they produce,
-  audit it adversarially, and make the final engineering and product calls.
-
-  That method travels. This year it has taken me from evidence-intelligence
-  infrastructure for legal investigations, with OCR, transcription and vector
-  retrieval over PostgreSQL and pgvector served to AI through MCP on Google
-  Cloud, to interactive websites for businesses, a booking platform, a hardware
-  product concept taken through adversarial validation, and the automation and
-  creative systems in between.
-
-  The domains change. The method doesn't.
-
-# Secondary line, rendered small and muted directly under About. No employer, no system name.
-current: "Currently an AI Specialist, building evidence-intelligence infrastructure."
-
-# "In motion" cards, in order. Details per card live in data/projects.yml.
-now:
-  - "Evidence intelligence platform: Ingestion, OCR, transcription and vector retrieval for litigation-scale document archives, served to AI through MCP servers on Cloud Run"
-  - "Airo Rentals booking platform: Live availability, scheduling and an admin console, built on the self-drive rental site"
-  - "Rumer Groups: Corporate website, specified in a 25,000-word PRD, built with AI-accelerated implementation and audited P0 to P3 before launch"
-  - "AURA — A hardware product concept taken through adversarial validation covering market, feasibility, regulation and the smallest viable version"
-
-# "How I work": the 8-stage method. Rendered as an animated diagram AND as Markdown text.
-method:
-  - { stage: "Frame",          line: "Break the problem down until the real one is visible." }
-  - { stage: "Research",       line: "Learn the domain before designing for it." }
-  - { stage: "Challenge",      line: "Should this exist? Where does the idea fail? What is the smallest version that proves it?" }
-  - { stage: "Specify",        line: "Write the product down precisely enough that nothing is left to interpretation." }
-  - { stage: "Architect",      line: "Data model, infrastructure and boundaries decided before code." }
-  - { stage: "Orchestrate",    line: "Direct AI agents as a force multiplier: scoped, parallel, and reviewed before anything is accepted." }
-  - { stage: "Audit",          line: "Read the output as an adversary. Severity-ranked, checked against the spec, never taken on trust." }
-  - { stage: "Ship & iterate", line: "Deploy, observe, and feed what breaks back into the spec." }
-
-# Closing line under the method, and the hero ticker source.
-principles:
-  - "Evidence over assertion. If a claim cannot be verified, it does not ship."
-
-# Proof line under the method, linking to this repository.
-proof:
-  text: "This profile is built with the same method: specification, truth-gated build, automated checks."
-  link: "https://github.com/hunainx/hunainx"
-
-# Technical depth (left side of the stack map).
-stack:
-  AI toolkit:            ["Claude", "Claude Code", "Claude Desktop", "MCP", "Google Antigravity", "Gemini"]
-  Cloud:                 ["Google Cloud Run", "Google Cloud Storage"]
-  Data & retrieval:      ["PostgreSQL", "pgvector", "Supabase", "OCR", "Transcription"]
-  Interactive web:       ["GSAP + ScrollTrigger", "WebGL2"]
-  Automation & delivery: ["GitHub Actions", "Netlify"]
-
-# Strategic range (right side of the stack map).
-focus: ["AI infrastructure", "Products & SaaS", "Interactive web", "Data & retrieval", "Automation", "Product strategy", "Creative technology"]
-
-# Public repos to feature. Empty = auto-pick recent public, non-fork repos.
-featured_repos: []
-
-repo_blurbs: {}
+# Markdown paragraphs under the banner.
+about:
+  - >-
+    I'm an AI specialist and product builder in Mysuru, India. I write the spec and the
+    architecture, direct AI coding agents through the build, then audit the result against
+    the spec before it ships.
 
 links:
-  website: ""
-  linkedin: ""
-  x: ""
-  email: ""
+  - { label: "Email", url: "mailto:hunainahmedx@gmail.com" }
+  - { label: "Frictionborn", url: "https://frictionborn.com" }
 
-# Visual accent: ember | signal | ion
-accent: "ember"
+# Open-source cards, in order. `repo` must be a public repo of this account.
+# art: evidence | citation | dust | registry (scripts/components/cards.py)
+work:
+  - repo: traceward
+    title: "Traceward"
+    text: "Audits AI-written code against its spec. Evidence is verified before a finding is reported."
+    licence: "Apache 2.0"
+    art: evidence
+  - repo: casefile
+    title: "Casefile"
+    text: "Turns a case's documents into an archive Claude can search and cite, down to the page."
+    licence: "AGPL 3.0"
+    art: citation
+  - repo: snap-vanish
+    title: "Snap Vanish"
+    text: "Snap your fingers on a video call and turn to dust. The room stays, your mic mutes."
+    licence: "MIT"
+    art: dust
+  - repo: startup-naming
+    title: "Startup Naming"
+    text: "A Claude skill that only suggests a name once its exact .com is confirmed free."
+    licence: "MIT"
+    art: registry
 
-# Show the private contribution COUNT (no repo names) when a PROFILE_READ_TOKEN secret exists.
+# "Live and in use" table. Leave url empty when there is nothing public to open.
+live:
+  - name: "Frictionborn"
+    url: "https://frictionborn.com"
+    text: "Product studio site and an open-source motion library for React. 25 components; the npm release is pending."
+  - name: "Airo Rentals"
+    url: "https://airorentals.com"
+    text: "Self-drive rental site in English, Kannada and Hindi, with date-based booking requests and upfront pricing."
+  - name: "Rumer Groups"
+    url: "https://rumergroups.com"
+    text: "Corporate site for the holding company behind Airo Rentals."
+  - name: "Evidence\u00a0platform"
+    url: ""
+    text: "OCR, transcription and vector search over legal document archives, served to Claude through MCP. Confidential, and separate from Casefile."
+
+method:
+  - "**Frame** the real problem, and ask whether the product should exist at all."
+  - "**Specify** it precisely: data, boundaries and behaviour are decided before code."
+  - "**Build** with AI agents in small, scoped pieces, and review every one."
+  - "**Audit** the result against the spec, fix what fails, then ship."
+
+tools:
+  - { group: "AI", items: "Claude Code, MCP, Google Antigravity, Gemini" }
+  - { group: "Code", items: "TypeScript, Python, React, GSAP, WebGL" }
+  - { group: "Data and cloud", items: "PostgreSQL, pgvector, Supabase, Google Cloud Run, Netlify" }
+
+# Include private contributions in the count when a PROFILE_READ_TOKEN secret exists (counts only).
 show_private_contribution_count: true
