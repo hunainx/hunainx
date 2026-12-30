@@ -1,8 +1,8 @@
 {
   "login": "hunainx",
   "name": "Hunain Ahmed",
-  "public_repos_total": 8,
-  "eligible_public_repos": 7,
+  "public_repos_total": 7,
+  "eligible_public_repos": 6,
   "stars_earned": 1,
   "repos": [
     {
@@ -35,18 +35,7 @@
       "language": "TypeScript",
       "stars": 0,
       "topics": [],
-      "pushed": "2026-12-28",
-      "has_language_bytes": true
-    },
-    {
-      "name": "jet-jam-legal",
-      "url": "https://github.com/hunainx/jet-jam-legal",
-      "homepage": "",
-      "description": "",
-      "language": "HTML",
-      "stars": 0,
-      "topics": [],
-      "pushed": "2026-11-17",
+      "pushed": "2026-12-29",
       "has_language_bytes": true
     },
     {
@@ -102,7 +91,7 @@
     "TypeScript": 3944531,
     "Python": 714934,
     "JavaScript": 134290,
-    "HTML": 69344,
+    "HTML": 50563,
     "CSS": 13541,
     "C#": 13465,
     "Shell": 12455,
@@ -128,11 +117,11 @@
   "language_share": [
     {
       "name": "TypeScript",
-      "pct": "80.0"
+      "pct": "80.3"
     },
     {
       "name": "Python",
-      "pct": "14.5"
+      "pct": "14.6"
     },
     {
       "name": "JavaScript",
@@ -140,7 +129,7 @@
     },
     {
       "name": "HTML",
-      "pct": "1.4"
+      "pct": "1.0"
     },
     {
       "name": "CSS",
@@ -151,9 +140,9 @@
       "pct": "1.0"
     }
   ],
-  "repos_with_language_bytes": 7,
+  "repos_with_language_bytes": 6,
   "contributions": {
-    "total_12mo": 5294,
+    "total_12mo": 5271,
     "weeks": [
       {
         "start": "2026-01-04",
@@ -703,25 +692,25 @@
       },
       {
         "start": "2026-10-25",
-        "count": 588,
+        "count": 574,
         "days": [
           64,
-          155,
+          151,
           144,
-          104,
-          76,
+          98,
+          75,
           15,
-          30
+          27
         ]
       },
       {
         "start": "2026-11-01",
-        "count": 481,
+        "count": 474,
         "days": [
-          29,
+          28,
           35,
-          199,
-          87,
+          194,
+          86,
           36,
           28,
           67
@@ -742,12 +731,12 @@
       },
       {
         "start": "2026-11-15",
-        "count": 295,
+        "count": 293,
         "days": [
           0,
           14,
-          90,
-          67,
+          89,
+          66,
           49,
           14,
           61
@@ -824,15 +813,16 @@
         "days": [
           0,
           15,
-          2
+          2,
+          0
         ]
       }
     ]
   },
   "signal": {
     "mode": "public",
-    "contributions_12mo": 5294,
-    "repos_contributed_12mo": 9,
+    "contributions_12mo": 5271,
+    "repos_contributed_12mo": 8,
     "sources": {
       "contributions_12mo": "public: GraphQL contributionCalendar",
       "repos_contributed_12mo": "public: GraphQL contributionsCollection by repository, public repositories only",
@@ -840,5 +830,5 @@
       "stars_earned": "public: REST stargazers_count, summed over eligible public repos"
     }
   },
-  "last_changed": "2026-12-29"
+  "last_changed": "2026-12-30"
 }
