@@ -814,6 +814,7 @@
           0,
           15,
           2,
+          0,
           0
         ]
       }
@@ -830,5 +831,5 @@
       "stars_earned": "public: REST stargazers_count, summed over eligible public repos"
     }
   },
-  "last_changed": "2026-12-30"
+  "last_changed": "2026-12-31"
 }
